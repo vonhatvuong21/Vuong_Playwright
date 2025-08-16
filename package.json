@@ -1,0 +1,15 @@
+{
+  "name": "playwirght-assignment",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test --ui",
+    "report": "npx playwright show-report",
+    "clean:evidence": "rimraf evidence & mkdir evidence",
+    "test:full": "npm run clean:evidence && npx playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.46.0",
+    "typescript": "^5.4.0"
+  }
+}
